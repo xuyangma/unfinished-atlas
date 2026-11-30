@@ -42,6 +42,6 @@ python3 install.py /path/to/your/project
 
 Unfinished Atlas 自身无遥测客户端、后台服务或自动同步。检索和文件读取受宿主平台权限及任务影响，提供机密材料前应查看平台的数据政策。[安全说明](SECURITY.md)
 
-原创部分采用 [PolyForm Noncommercial 1.0.0](LICENSE)，属于 Source Available。超出许可证允许范围的用途须[单独授权](COMMERCIAL_LICENSING.md)。第三方部分沿用其原始授权。
+原创部分采用 [PolyForm Noncommercial 1.0.0](LICENSE)（Source Available），并附带[内部科研使用附加许可](COMMERCIAL_LICENSING.md#additional-permission-for-internal-research-use)：允许包括商业研究团队和企业实验室在内的任何组织在**内部研发与实验辅助**中免费使用与修改。禁止将本框架或其衍生包直接用于牟利或对外商业化提供（如付费 skill 商品、收费 SaaS/API、付费课程或商业咨询交付件）；此类用途须[单独授权](COMMERCIAL_LICENSING.md#uses-requiring-separate-authorization)。第三方部分沿用其原始授权。
 
 感谢 Research Taste Distillation、Nuwa、Orchestra AI Research Skills 和 K-Dense Scientific Agent Skills。[来源说明](THIRD_PARTY_NOTICES.md)保留方法来源、其他参考与原始声明。引用请注明[版本及提交](CITATION.cff)。参与方式见[贡献指南](CONTRIBUTING.md)、[变更记录](CHANGELOG.md)和[路线图](ROADMAP.md)。

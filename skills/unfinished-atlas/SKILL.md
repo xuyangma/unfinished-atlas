@@ -19,4 +19,4 @@ Select the route that matches the research decision. For mixed requests, diagnos
 
 When a strategy file is absent, empty or out of scope, state the gap and proceed with the general route. Missing primary texts constrain the claims supported by a source. Shared authors, datasets and assumptions can create dependence even across distinct publications. Researcher agreement supplies no independent observations.
 
-Original instructions are available under [PolyForm Noncommercial 1.0.0](https://github.com/polyformproject/polyform-licenses/blob/1.0.0/PolyForm-Noncommercial-1.0.0.md). Methodological credits are provided in the repository’s THIRD_PARTY_NOTICES.md.
+Original instructions are available under [PolyForm Noncommercial 1.0.0](https://github.com/polyformproject/polyform-licenses/blob/1.0.0/PolyForm-Noncommercial-1.0.0.md), with an additional permission in the repository’s `COMMERCIAL_LICENSING.md` allowing internal research use (including within commercial organizations) provided the material is not directly monetized or offered externally for payment. Methodological credits are provided in the repository’s `THIRD_PARTY_NOTICES.md`.

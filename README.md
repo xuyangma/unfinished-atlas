@@ -3,12 +3,18 @@
 # Unfinished Atlas
 
 **The Pursuit of Understanding.**  
-An evidence-grounded scientific reasoning framework for AI agents.  
+A framework for distilling how scientists make discoveries into research strategies that AI agents can study, test, and adapt across disciplines.
 *Question deeply. Conjecture boldly. Verify rigorously.*
 
-[中文](README_CN.md) · [Examples](examples/inquiries.md) · [Contribution map](docs/contributions.md)
+Science passes down ways of discovering as well as discoveries. Two researchers can see the same unexpected result and choose different experiments. One suspects the instrument and repeats the measurement by another means. The other sees a limit of the theory and looks for a case where its prediction must fail. What did each notice? What evidence would change either researcher's mind?
 
-A research map is always provisional. Mark what the evidence establishes, where competing explanations still fit, and which observation could redraw the boundary. An agent can propose an explanation long before the evidence distinguishes it from its rivals. Unfinished Atlas makes that gap explicit and asks which observation would change the decision. Its protocols apply across mathematics, statistics, computing, engineering, the natural and social sciences, and interdisciplinary research.
+**Unfinished Atlas calls the work of recovering those choices from the public record research strategy distillation.** Papers, books, lectures, and documented experiments can show why a team chose one question, which assumption it challenged, how it devised a method, and why a particular comparison mattered. A strategy card turns that evidence into a usable decision: when to try the method, what to do, what it predicts, and when to abandon it. Each card cites the source and distinguishes the authors’ stated reasoning from an inference drawn across works.
+
+The aim is a library in which methods can travel across fields without losing their limits. A statistician’s check for dependence, for example, could help an ecologist ask whether a hundred observations represent a hundred independent sites. That analogy suggests an experiment; its value in the new setting remains to be tested. An agent can use the same discipline when proposing an algorithm, diagnosing a failure, or choosing between competing hypotheses.
+
+The public alpha provides the distillation protocol and two bibliographic starting points. No scholar-derived strategy has yet been admitted to the public register. **The long-term goal is for AI to learn how people create knowledge, and to put those methods to work on questions that remain open.**
+
+[Examples](examples/inquiries.md) · [Contribution map](docs/contributions.md) · [Chinese edition](README_CN.md)
 
 ## Install in a Codex project
 
@@ -44,6 +50,6 @@ The [public register](skills/unfinished-atlas/references/strategies.md) contains
 
 Unfinished Atlas has no telemetry client, background service or automatic sync. Searches and file access depend on the host, its permissions and the research request. Check platform data policies before supplying confidential material. [Security](SECURITY.md)
 
-Original material is source available under [PolyForm Noncommercial 1.0.0](LICENSE). Uses beyond the license permissions require [separate authorization](COMMERCIAL_LICENSING.md). The original third-party grants apply to their respective components.
+Original material is source available under [PolyForm Noncommercial 1.0.0](LICENSE), plus an explicit [internal research-use permission](COMMERCIAL_LICENSING.md#additional-permission-for-internal-research-use) that allows internal use by commercial research teams and company labs. Direct commercial monetization—such as paid skill listings, paid SaaS/APIs, paid courses, or consulting deliverables—still requires [separate authorization](COMMERCIAL_LICENSING.md#uses-requiring-separate-authorization). The original third-party grants apply to their respective components.
 
 Credit goes to Research Taste Distillation, Nuwa, Orchestra AI Research Skills and K-Dense Scientific Agent Skills. Additional methodological influences and original notices are recorded in [third-party notices](THIRD_PARTY_NOTICES.md). Cite the release and revision using [CITATION.cff](CITATION.cff). For changes see [contributing](CONTRIBUTING.md), the [changelog](CHANGELOG.md) and [roadmap](ROADMAP.md).
