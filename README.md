@@ -38,9 +38,9 @@ The entry selects an operation, inspects the evidence and returns a decision wit
 | B · Diagnose | Competing explanations, predictions in opposite directions and a discriminating test |
 | C · Review | An audit of controls, budgets, replication units and the strongest defensible claim |
 | D · Distill | Versioned method cards with source locators, scope, counterexamples and admission decisions |
-| E · Execute | Work against an agreed protocol, a prospective forecast and a record of what changed |
+| E · Execute | Work against an agreed protocol with execution safeguards, a prospective forecast and a record of what changed |
 
-[Read the entry](skills/unfinished-atlas/SKILL.md) for routing and the [admission protocol](skills/unfinished-atlas/references/admission.md) for evidence standards. The integration adds a recorded independent idea before strategy use, explicit dependence checks, traceable novelty searches and decision calibration. Strategy selection and critique rely on the host following the instructions.
+[Read the entry](skills/unfinished-atlas/SKILL.md) for routing, the [admission protocol](skills/unfinished-atlas/references/admission.md) for evidence standards, and the [execution safeguards](skills/unfinished-atlas/references/execution.md) for compute and evaluation controls. The integration adds a recorded independent idea before strategy use, upfront admitted-ID anchoring, explicit dependence and post-processing isolation checks, traceable novelty searches and decision calibration. Strategy selection and critique rely on the host following the instructions.
 
 ## Public evidence and limits
 

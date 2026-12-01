@@ -30,9 +30,9 @@ python3 install.py /path/to/your/project
 | B · 诊断 | 列出竞争解释、相反预测和可行的判别实验 |
 | C · 评审 | 核对对照、预算、独立单位和证据允许的结论 |
 | D · 提炼 | 对有版本的具体策略记录来源、范围、反例与准入决定 |
-| E · 执行 | 按已定协议推进，记录事前预测、偏差和复盘结果 |
+| E · 执行 | 按已定协议与执行守则推进，记录事前预测、偏差、后处理隔离与复盘结果 |
 
-[技能入口](skills/unfinished-atlas/SKILL.md)规定何时切换路线，[准入流程](skills/unfinished-atlas/references/admission.md)说明证据要求。本版将独立提案、共享证据检查、可追溯的查新和决策校准连接到同一研究决定。选路和批评依靠宿主模型遵循指令。
+[技能入口](skills/unfinished-atlas/SKILL.md)规定何时切换路线，[准入流程](skills/unfinished-atlas/references/admission.md)说明证据要求，[执行与评测守则](skills/unfinished-atlas/references/execution.md)约定算力执行防错与通用评测审计。本版将独立提案、低成本策略 ID 前置锚定、共享证据与后处理隔离检查、可追溯查新和决策校准连接到同一研究决定。选路和批评依靠宿主模型遵循指令。
 
 ## 资料与局限
 

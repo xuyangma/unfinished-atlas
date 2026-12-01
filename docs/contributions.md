@@ -9,6 +9,8 @@
 | Novelty | Concept and mechanism search | Two dated search receipts with scope and closest primary sources. Coverage depends on access. |
 | Calibration | Prospective forecasts and review | Pair the forecast and stopping condition with subsequent outcome. Long-term calibration is unmeasured. |
 | Transfer | Case-based analogy | Specify mechanism, boundary, and cheapest failure test. Demonstrated transfer requires independent observations. |
+| Execution safeguards | Reproducibility and evaluation checklists | Pin artifact hashes, isolate raw vs. deterministic post-processing, enforce single-use held-out tests, stage heavy compute, and apply Equal-N, 2×2 controllability, and uncurated qualitative audits. |
+| Upfront strategy anchoring | Problem-routed strategy lookup | Anchor 1–2 admitted strategy IDs upfront in diagnosis, review, and ablation design (≤4 cards total) with explicit fallback when no card matches. |
 | Degradation | Evidence-aware reporting | Continue general analysis when inputs are missing and identify unresolved claims. |
 
 The release ships instructions and examples. Experimental learning algorithms are tracked in the [roadmap](../ROADMAP.md). See the [source credits](../THIRD_PARTY_NOTICES.md) for individual antecedents.
